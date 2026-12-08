@@ -34,6 +34,3 @@ The `DefaultTabController` length, number of `TabBar` tabs, and number of `TabBa
 
 `Table` keeps the Time, Booth, and Org columns aligned across schedule rows, and its column widths can be set once for the whole table. Separate `Row` widgets inside a `Column` size their contents independently, so the columns may not line up. See [`schedule_screen.dart`](lib/screens/schedule_screen.dart#L50).
 
-## Submission evidence
-
-The assignment instructions also ask for screenshots showing the app working. Add the requested screenshots to the submission materials before uploading the project.
